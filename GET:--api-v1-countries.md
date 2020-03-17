@@ -14,6 +14,7 @@ Error response:
    "status":true,
    "cause": "Demo error!"
 }
+`
 Successful response:
 `
 {
