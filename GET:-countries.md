@@ -10,7 +10,7 @@ Request type: `GET`
 Error response:
 
     {
-      "status":true,
+      "status":false,
       "cause": "Demo error!"
     }
 
